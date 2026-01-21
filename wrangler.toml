@@ -4,8 +4,7 @@ compatibility_date = "2024-01-01"
 
 # ✅ UPDATED TO RENDER URL
 [vars]
-ENGINE_BASE_URL = "https://ugboard-engine.onrender.com"  # ← CHANGED TO RENDER
-MAX_RETRIES = "3"
+ENGINE_BASE_URL = "https://ugboard-engine-main-ea8a39f.kuberns.cloud"  # NEW, CORRECT URL
 RETRY_DELAY_MS = "1000"
 
 # ✅ Make sure this secret is set in Cloudflare Dashboard
